@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="48%" stop-color="#1E3A5F"/>
+      <stop offset="82%" stop-color="#355C7D"/>
+      <stop offset="100%" stop-color="#6C5B7B"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27323F"/>
+      <stop offset="100%" stop-color="#151C24"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#F59E0B" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warnGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#duskSky)"/>
+  <!-- Subtle city skyline -->
+  <g fill="#0E223B" opacity="0.72">
+    <rect x="0" y="290" width="90" height="170"/>
+    <rect x="95" y="250" width="75" height="210"/>
+    <rect x="175" y="305" width="60" height="155"/>
+    <rect x="240" y="270" width="110" height="190"/>
+    <rect x="460" y="260" width="95" height="200"/>
+    <rect x="560" y="295" width="80" height="165"/>
+    <rect x="645" y="235" width="100" height="225"/>
+    <rect x="750" y="280" width="50" height="180"/>
+  </g>
+  <!-- Distant lit windows -->
+  <g fill="#FDE68A" opacity="0.55">
+    <rect x="112" y="270" width="8" height="10" rx="1"/>
+    <rect x="132" y="270" width="8" height="10" rx="1"/>
+    <rect x="112" y="295" width="8" height="10" rx="1"/>
+    <rect x="148" y="320" width="8" height="10" rx="1"/>
+    <rect x="260" y="295" width="10" height="12" rx="1"/>
+    <rect x="285" y="315" width="10" height="12" rx="1"/>
+    <rect x="480" y="285" width="9" height="11" rx="1"/>
+    <rect x="515" y="305" width="9" height="11" rx="1"/>
+    <rect x="665" y="265" width="10" height="12" rx="1"/>
+    <rect x="695" y="290" width="10" height="12" rx="1"/>
+    <rect x="665" y="320" width="10" height="12" rx="1"/>
+  </g>
+  <!-- Working distant streetlight -->
+  <rect x="145" y="310" width="8" height="145" fill="#334155"/>
+  <path d="M149 312 Q165 298 186 300" stroke="#334155" stroke-width="6" fill="none"/>
+  <circle cx="188" cy="306" r="65" fill="url(#amberGlow)"/>
+  <ellipse cx="188" cy="303" rx="12" ry="4" fill="#FEF3C7"/>
+  <!-- Trees -->
+  <g fill="#12313F">
+    <circle cx="70" cy="405" r="46"/>
+    <circle cx="620" cy="412" r="42"/>
+    <circle cx="685" cy="400" r="52"/>
+  </g>
+  <!-- Sidewalk and curb -->
+  <rect x="0" y="438" width="800" height="32" fill="#475569"/>
+  <rect x="0" y="465" width="800" height="10" fill="#EAB308"/>
+  <g fill="#1E293B">
+    <rect x="40" y="465" width="60" height="10"/>
+    <rect x="160" y="465" width="60" height="10"/>
+    <rect x="280" y="465" width="60" height="10"/>
+    <rect x="400" y="465" width="60" height="10"/>
+    <rect x="520" y="465" width="60" height="10"/>
+    <rect x="640" y="465" width="60" height="10"/>
+  </g>
+  <!-- Road -->
+  <rect x="0" y="475" width="800" height="125" fill="url(#roadGrad)"/>
+  <g fill="#94A3B8" opacity="0.4">
+    <rect x="45" y="535" width="85" height="7" rx="3"/>
+    <rect x="200" y="535" width="85" height="7" rx="3"/>
+    <rect x="355" y="535" width="85" height="7" rx="3"/>
+    <rect x="510" y="535" width="85" height="7" rx="3"/>
+    <rect x="665" y="535" width="85" height="7" rx="3"/>
+  </g>
+  <!-- Broken leaning LED streetlight pole (foreground focus) -->
+  <g transform="translate(390, 460) rotate(13)">
+    <rect x="-18" y="-12" width="36" height="16" rx="3" fill="#334155"/>
+    <path d="M-10 -8 L-5 -315 L5 -315 L10 -8 Z" fill="#64748B"/>
+    <path d="M-4 -315 L4 -315 L8 -8 L-2 -8 Z" fill="#94A3B8" opacity="0.45"/>
+    <!-- Curved arm -->
+    <path d="M0 -308 Q20 -345 96 -336" stroke="#64748B" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <!-- Broken tilted LED fixture -->
+    <g transform="translate(96, -333) rotate(28)">
+      <rect x="-24" y="-8" width="54" height="16" rx="5" fill="#1E293B" stroke="#94A3B8" stroke-width="1.5"/>
+      <rect x="-16" y="6" width="38" height="5" rx="2" fill="#475569"/>
+      <!-- Hanging loose wire -->
+      <path d="M8 10 Q24 38 12 60" stroke="#0F172A" stroke-width="2.5" fill="none"/>
+      <circle cx="12" cy="61" r="24" fill="url(#warnGlow)"/>
+      <circle cx="12" cy="61" r="3.5" fill="#FCA5A5"/>
+    </g>
+  </g>
+  <!-- AI Detection subtle reticle overlay -->
+  <g stroke="#2DD4BF" stroke-width="2.5" fill="none" opacity="0.88">
+    <path d="M350 112 L350 88 L376 88"/>
+    <path d="M555 88 L580 88 L580 112"/>
+    <path d="M350 250 L350 274 L376 274"/>
+    <path d="M555 274 L580 274 L580 250"/>
+  </g>
+  <rect x="358" y="54" width="214" height="28" rx="14" fill="#0B2545" fill-opacity="0.88" stroke="#2DD4BF" stroke-width="1"/>
+  <circle cx="375" cy="68" r="5" fill="#F59E0B"/>
+  <text x="388" y="73" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Streetlight Tilt • Unlit Pole</text>
+</svg>
